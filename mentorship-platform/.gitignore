@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+target
+.idea
+*.iml
+.DS_Store
+*.log
+backend/.env
+frontend/.env.local

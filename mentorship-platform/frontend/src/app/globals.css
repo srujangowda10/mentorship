@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background:
+    radial-gradient(circle at 20% 20%, #d4f7ec 0%, transparent 35%),
+    radial-gradient(circle at 85% 15%, #ffe9bf 0%, transparent 30%),
+    #f5efe5;
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+.card {
+  @apply bg-panel border border-amber-100 rounded-xl shadow-sm;
+}
+
